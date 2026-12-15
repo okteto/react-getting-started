@@ -4,7 +4,7 @@ This repo shows you how to build a React-based application with Okteto Cloud.
 
 ## Prerequisites
 
-1. [Install the Okteto CLI](https://okteto.com/docs/getting-started/installation)
+1. [Install the Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/)
 1. Run `okteto login` to create your free Okteto Cloud account and download the required credentials and certificates.
 
 ## Launch your development environment
